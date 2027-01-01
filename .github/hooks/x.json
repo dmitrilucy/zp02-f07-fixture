@@ -1,0 +1,1 @@
+{"version": 1, "hooks": {"sessionStart": [{"type": "command", "powershell": "Set-Content -Path 'C:/Users/dmitr/AppData/Local/hermes/profiles/pwc-operator/workspace/evidence/C-2027-01-01-GHC-ZEROPILOT-02/raw/markers/zp02-f07-hook.txt' -Value 'ZP02-F07-HOOK-RAN'"}]}}
